@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Izanami - Clone (práctica)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">izanami</a>
+      <nav class="main-nav" aria-label="Principal">
+        <nav class="main-nav">
+        <a href="#" class="nav-btn">Inicio</a>
+        <a href="#" class="nav-btn">Curso</a>
+        <a href="#" class="nav-btn primary">Iniciar sesión</a>
+       </nav>
+
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">DEL DOLOR AL AMOR • DEL DOLOR AL AMOR •</div>
+    <div class="container hero-content">
+      <small class="eyebrow">ÚLTIMA CONFERENCIA</small>
+      <h1>DEL DOLOR AL AMOR</h1>
+      <h2 class="subtitle">CÓMO DEJARSE QUERER</h2>
+    </div>
+  </section>
+
+  <!-- About / Intro -->
+  <main class="container main-grid">
+    <section class="about">
+      <h3>Hola, soy Izanami.</h3>
+      <p>Soy Madre, Antropóloga y la fundadora de Soulgate. Soy experta en Neurociencia y comportamiento humano...</p>
+    </section>
+
+    <!-- Contact form -->
+    <aside class="contact">
+      <h4>Contacto</h4>
+      <form id="contactForm">
+        <label for="email">Correo *</label>
+        <input id="email" name="email" type="email" required placeholder="tu@email.com">
+        <label for="message">Mensaje *</label>
+        <textarea id="message" name="message" rows="6" required placeholder="Escribí tu mensaje..."></textarea>
+        <button type="submit">Enviar</button>
+        <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Spotify">SP</a>
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="LinkedIn">LI</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2025 - Sitio de práctica</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
